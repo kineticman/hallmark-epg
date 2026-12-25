@@ -16,182 +16,6 @@
     <display-name lang="en">Non-Stop Mysteries</display-name>
     <icon src="https://raw.githubusercontent.com/kineticman/hallmark-epg/main/logos/mysteries_improved.png" />
   </channel>
-  <programme start="20261224144259 +0000" stop="20261224161437 +0000" channel="hallmark_hits">
-    <title lang="en">Roadhouse Romance</title>
-    <desc lang="en">Country music fan Callie is determined to continue her late grandfather's legacy. While TV director Luke is in town, he teaches her that sometimes it's best to look forward instead of back. Stars Lauren Alaina and Tyler Hynes.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080757-1798123379/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=77c441a0" />
-  </programme>
-  <programme start="20261224161437 +0000" stop="20261224174420 +0000" channel="hallmark_hits">
-    <title lang="en">3 Bed, 2 Bath, 1 Ghost</title>
-    <desc lang="en">A 1920's ghost refuses to leave estate agent Anna's newly listed home. Worse, the spirit is convinced she cannot "pass over" until she gets Anna back together with her ex. Stars Julie Gonzalo, Chris McNally, Madeleine Arthur.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080758-1798128877/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=47f69015" />
-  </programme>
-  <programme start="20261224174420 +0000" stop="20261224191503 +0000" channel="hallmark_hits">
-    <title lang="en">The Story of Us</title>
-    <desc lang="en">Jamie learns that her first love Sawyer is the architect of a development that wants to change her beloved neighborhood and threatens her bookstore. Can old Valentines help them see eye to eye? Starring Maggie Lawson and Sam Page.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080759-1798134260/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=b976475a" />
-  </programme>
-  <programme start="20261224191503 +0000" stop="20261224204702 +0000" channel="hallmark_hits">
-    <title lang="en">The Christmas Secret</title>
-    <desc lang="en">Christine Eisley is a single mom of two struggling to keep her family afloat during Christmas. As the holidays progress, she comes to find her struggles are replaced by good fortune.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080760-1798139703/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=70381e54" />
-  </programme>
-  <programme start="20261224204702 +0000" stop="20261224221855 +0000" channel="hallmark_hits">
-    <title lang="en">Royal Matchmaker</title>
-    <desc lang="en">A NYC matchmaker is hired by a king to find his son a suitable wife in time for a celebration. As the clock ticks towards the deadline, he finds him the perfect wife, only to realize that she's fallen in love with him.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080761-1798145222/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=f0b24e82" />
-  </programme>
-  <programme start="20261224221855 +0000" stop="20261224235936 +0000" channel="hallmark_hits">
-    <title lang="en">The Lost Valentine</title>
-    <desc lang="en">Susan Allison, TV reporter, receives a sentimental news assignment: the story of Caroline Thomas, who has waited 60 years for her pilot husband; declared missing in action during World War II, to return to her.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-PG</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080762-1798150735/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=a043ffaa" />
-  </programme>
-  <programme start="20261224235936 +0000" stop="20261225012914 +0000" channel="hallmark_hits">
-    <title lang="en">Love Under the Stars</title>
-    <desc lang="en">When a 30-something woman living in an infinite state of youth is finally forced out into the real world, she befriends a young girl and a widower that will teach her that it is okay to grow up. Stars Ashley Newbrough.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080763-1798156776/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=486bf6bd" />
-  </programme>
-  <programme start="20261225012914 +0000" stop="20261225025832 +0000" channel="hallmark_hits">
-    <title lang="en">Winter Love Story</title>
-    <desc lang="en">When author Cassie's first novel isn't selling, she is paired on a book tour with author Elliot to boost Cassie's sales - but along the way a romance starts to blossom. Stars Jen Lilley, Kevin McGarry, and Mary-Margaret Humes.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080764-1798162154/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=643c7e98" />
-  </programme>
-  <programme start="20261225025832 +0000" stop="20261225042836 +0000" channel="hallmark_hits">
-    <title lang="en">Once Upon a Prince</title>
-    <desc lang="en">Susanna accepts help one day from handsome stranger Nate. Sparks between them fly, but when a photo of them gets leaked to the press, Susanna is in for a shock when she discovers he's about to become King Nathaniel of Cambria.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080765-1798167512/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=4a073e76" />
-  </programme>
-  <programme start="20261225042836 +0000" stop="20261225055754 +0000" channel="hallmark_hits">
-    <title lang="en">An Unexpected Valentine</title>
-    <desc lang="en">A chance encounter on Valentine's Day brings Hannah and Finn together as they race through New York City to return a lost engagement ring and save one couple's special day. Stars Lacey Chabert, Robert Buckley.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080766-1798172916/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=b0357510" />
-  </programme>
-  <programme start="20261225055754 +0000" stop="20261225064650 +0000" channel="hallmark_hits">
-    <title lang="en">Paris, Revisited</title>
-    <desc lang="en">Nonprofit executive Chelsea is in Paris to secure a major donor, but begins an unexpected journey across Europe to reconnect with her past loves. Stars Lacey Chabert, Scott Michael Foster, Henry Czerny, and Barbara Niven.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-PG</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080767-1798178274/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=2901c0ce" />
-  </programme>
-  <programme start="20261225064650 +0000" stop="20261225081608 +0000" channel="hallmark_hits">
-    <title lang="en">Haul Out the Halloween</title>
-    <desc lang="en">New, Halloween-obsessed neighbors inspire residents of Evergreen Lane to haul out their spookiest costumes and décor to become EverSCREAM Lane. Stars Lacey Chabert, Wes Brown, Stephen Tobolowsky, Melissa Peterman, Ellen Travolta.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080768-1798181210/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=bd511098" />
-  </programme>
-  <programme start="20261225081608 +0000" stop="20261225094531 +0000" channel="hallmark_hits">
-    <title lang="en">The Wedding Veil</title>
-    <desc lang="en">After discovering a long-lost painting, museum curator Avery and new board member Peter investigate the artwork's origins as they plan a gala to unveil it. Stars Lacey Chabert, Kevin McGarry, Autumn Reeser, Alison Sweeney.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080769-1798186568/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=383ccc50" />
-  </programme>
-  <programme start="20261225094531 +0000" stop="20261225111449 +0000" channel="hallmark_hits">
-    <title lang="en">The Wedding Veil Expectations</title>
-    <desc lang="en">Avery and Peter try to keep the romance alive while renovating an old house and juggling work, but everything takes on a new perspective when Avery has a surprise for Peter. Stars Lacey Chabert and Kevin McGarry.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080770-1798191931/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=eea52bd4" />
-  </programme>
-  <programme start="20261225111449 +0000" stop="20261225124402 +0000" channel="hallmark_hits">
-    <title lang="en">My Secret Valentine</title>
-    <desc lang="en">A young woman takes advice from the chalkboard notes  that her mysterious house rental tenant leaves when a slick sales rep arrives with plans to buy her family' prized winery. Stars Lacey Chabert, Andrew Walker.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080771-1798197289/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=19edc881" />
-  </programme>
-  <programme start="20261225124402 +0000" stop="20261225141550 +0000" channel="hallmark_hits">
-    <title lang="en">The Perfect Bride</title>
-    <desc lang="en">Fitness instructor Molly runs the very popular Bridal Boot Camp, helping prospective brides-to-be get in shape, for their big day. But things get complicated when she meets Nick, the fiancé of one of her clients and sparks fly.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080772-1798202642/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=72e5ad01" />
-  </programme>
   <programme start="20261225141550 +0000" stop="20261225154551 +0000" channel="hallmark_hits">
     <title lang="en">The Perfect Bride: Wedding Bells</title>
     <desc lang="en">Newly engaged Nick and Molly have six weeks to plan the wedding of their dreams. Things get even more complicated when Steven, who once left Molly at the altar, comes back into her life with a business offer.</desc>
@@ -236,181 +60,181 @@
     </rating>
     <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080776-1798224394/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=811505a8" />
   </programme>
-  <programme start="20261224142957 +0000" stop="20261224155915 +0000" channel="hallmark_romcoms">
-    <title lang="en">Return to Office</title>
-    <desc lang="en">After making the return to the office on a hybrid schedule, two coworkers known to each other only as Ms. Monday and Mr. Tuesday start sending friendly notes, sparking an office romance. Stars Janel Parrish, Scott Michael Foster.</desc>
+  <programme start="20261225202757 +0000" stop="20261225215514 +0000" channel="hallmark_hits">
+    <title lang="en">The Sweetest Heart</title>
+    <desc lang="en">Maddie is doing everything she can to save her cupcake business. With the help of a handsome investment banker, Maddie's luck begins to turn around in all aspects of her life. But then her first love Nate unexpectedly returns.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051647-1798122597/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=296397cd" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080777-1798230477/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=d81a81e0" />
   </programme>
-  <programme start="20261224155915 +0000" stop="20261224172833 +0000" channel="hallmark_romcoms">
-    <title lang="en">The Professional Bridesmaid</title>
-    <desc lang="en">When a Professional Bridesmaid books a high-profile wedding, she must keep her true identity a secret, not only from the wedding party but also from the handsome reporter covering the event. Stars Hunter King, Chandler Massey.</desc>
+  <programme start="20261225215514 +0000" stop="20261225232527 +0000" channel="hallmark_hits">
+    <title lang="en">Falling for You</title>
+    <desc lang="en">Radio host Lacey is hosting a bachelor bakeoff to raise money to save the radio station. When her star bachelor backs out, she enlists visiting businessman Zac to fill the spot.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051648-1798127955/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=09cbd363" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080778-1798235714/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=49aca7ee" />
   </programme>
-  <programme start="20261224172833 +0000" stop="20261224185751 +0000" channel="hallmark_romcoms">
-    <title lang="en">Date with Love</title>
-    <desc lang="en">After A-list actress, Alex Allen, has an epic Hollywood meltdown, she is in need of some positive publicity. Salvation comes in the form of a small town boy's video "Promposal" in which the student invites Alex to prom.</desc>
+  <programme start="20261225232527 +0000" stop="20261226005445 +0000" channel="hallmark_hits">
+    <title lang="en">Appetite for Love</title>
+    <desc lang="en">Mina has everything going for her, but her world is suddenly turned upside down when work sends her to her hometown in Tennessee to convince an old, stubborn restaurant owner to sell his property.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051649-1798133313/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=e821e9fd" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080779-1798241127/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=df111905" />
   </programme>
-  <programme start="20261224185751 +0000" stop="20261224202913 +0000" channel="hallmark_romcoms">
-    <title lang="en">Royally Ever After</title>
-    <desc lang="en">Danny proposes to Sara and reveals he is the prince of St. Ives. They need his disapproving parents' blessing. Sara must fight to remain true to herself, while adjusting to this new lifestyle.</desc>
+  <programme start="20261226005445 +0000" stop="20261226022608 +0000" channel="hallmark_hits">
+    <title lang="en">Curious Caterer: Dying for Chocolate</title>
+    <desc lang="en">Colorado caterer Goldy Berry teams with detective Tom Schultz to identify the ingredients that led to the mysterious death of her friend — and ends up discovering a hidden recipe for murder. Stars Nikki Deloach and Andrew Walker.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
-      <value>TV-G</value>
+      <value>TV-PG</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051650-1798138671/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=b780b799" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080780-1798246485/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=0f263e1c" />
   </programme>
-  <programme start="20261224202913 +0000" stop="20261224215831 +0000" channel="hallmark_romcoms">
-    <title lang="en">A Picture of Her</title>
-    <desc lang="en">Beth unwittingly becomes the subject of an award-winning magazine's cover and goes on a quest to uncover the true identity of the mystery photographer who snapped her photo.  Stars Tyler Hynes, Rhiannon Fish.</desc>
+  <programme start="20261226022608 +0000" stop="20261226035356 +0000" channel="hallmark_hits">
+    <title lang="en">Truly, Madly, Sweetly</title>
+    <desc lang="en">When Natalie and Eric each inherit a share of an old bakery, this unlikely pair must decide what's in store for this historic landmark. When both of their careers come to a screeching halt, an opportunity presents itself.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051651-1798144153/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=69cc4783" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080781-1798251968/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=934f68e2" />
   </programme>
-  <programme start="20261224215831 +0000" stop="20261224232749 +0000" channel="hallmark_romcoms">
-    <title lang="en">Just My Type</title>
-    <desc lang="en">Vanessa interviews author Martin Clayborne and reevaluates her writing career. Stars Bethany Joy Lenz, Brett Dalton.</desc>
+  <programme start="20261226035356 +0000" stop="20261226052550 +0000" channel="hallmark_hits">
+    <title lang="en">Crown for Christmas</title>
+    <desc lang="en">After getting fired from her job, Allie accepts a temp job as governess to Princess Theodora. A spark forms between Allie and Theodora's father Maximillion, the King of Winshire.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051652-1798149511/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=f60b2b45" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080782-1798257236/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=131b58de" />
   </programme>
-  <programme start="20261224232749 +0000" stop="20261225005920 +0000" channel="hallmark_romcoms">
-    <title lang="en">The Reluctant Royal</title>
-    <desc lang="en">Philly mechanic Johnny is surprised to learn that his long-lost father is a duke. But the duke isn't quite what he expected, nor are his growing feelings for the duke's advisor Prudence. Stars Andrew Walker, Emilie de Ravin.</desc>
+  <programme start="20261226052550 +0000" stop="20261226065717 +0000" channel="hallmark_hits">
+    <title lang="en">Love in Design</title>
+    <desc lang="en">In need of a shakeup on her home-makeover TV show, Hannah is sent to her New England hometown to renovate the historical Lewisburg Manor. Her old flame Jeff is assigned to make sure Hannah's design preserves the historical manor.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051653-1798154869/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=05f01f9a" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080783-1798262750/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=cd0f02d2" />
   </programme>
-  <programme start="20261225005920 +0000" stop="20261225022918 +0000" channel="hallmark_romcoms">
-    <title lang="en">Beverly Hills Wedding</title>
-    <desc lang="en">A meddling woman wins her sister an all-paid-for Beverly Hills Wedding, but is disappointed to learn her ex will be invited along to help plan. Stars Brooke D'Orsay &amp; Brendan Penny.</desc>
+  <programme start="20261226065717 +0000" stop="20261226082649 +0000" channel="hallmark_hits">
+    <title lang="en">Season for Love</title>
+    <desc lang="en">When a talented chef returns to her Texas hometown, she winds up entering the town's famous BBQ cookoff and gets more than she bargained for when the surprise judge turns out to be her high school love. Stars Autumn Reeser.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051654-1798160360/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=13dc1584" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080784-1798268237/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=6fe4145d" />
   </programme>
-  <programme start="20261225022918 +0000" stop="20261225035836 +0000" channel="hallmark_romcoms">
-    <title lang="en">Double Scoop</title>
-    <desc lang="en">Nora discovers the best ice cream and hopes to land them as a client. Her sweet dreams hit a snag when her former colleague James has the same idea. Old sparks begin to melt the frosty tension. Stars Taylor Cole, Ryan McPartlin.</desc>
+  <programme start="20261226082649 +0000" stop="20261226095642 +0000" channel="hallmark_hits">
+    <title lang="en">Love, Once and Always</title>
+    <desc lang="en">When Lucy's childhood sweetheart plans to tear down the Gilded Age estate and replace it with a golf course, Lucy fights to preserve the historic mansion at all costs. Stars Amanda Schull and Peter Porte.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051655-1798165758/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=560f43a9" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080785-1798273609/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=f5cd22d1" />
   </programme>
-  <programme start="20261225035836 +0000" stop="20261225052754 +0000" channel="hallmark_romcoms">
-    <title lang="en">Falling Into Place</title>
-    <desc lang="en">Kaia returns home for her town's fall festival as well as her high school reunion and spends the week with her childhood best friend, James, to complete their unfinished fall bucket list. Stars Alvina August, Nathan Witte.</desc>
+  <programme start="20261226095642 +0000" stop="20261226112424 +0000" channel="hallmark_hits">
+    <title lang="en">A Valentine's Match</title>
+    <desc lang="en">Fired from her job as a reality TV host, Natalie returns home for Valentine's Day, only to find herself running the town festival's auction with her ex-fiance thanks to two scheming mothers. Bethany Joy Lenz, Luke Macfarlane.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051656-1798171116/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=fd9fc498" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080786-1798279002/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=f9063c49" />
   </programme>
-  <programme start="20261225052754 +0000" stop="20261225065712 +0000" channel="hallmark_romcoms">
-    <title lang="en">Two for Tee</title>
-    <desc lang="en">Tee is a Chinese American pottery artist who meets new community center handyman Will. As she learns about her family's traditions through art, can she and Will save the center from closure? Stars Janel Parrish, Chris McNally.</desc>
+  <programme start="20261226112424 +0000" stop="20261226125612 +0000" channel="hallmark_hits">
+    <title lang="en">Love on the Sidelines</title>
+    <desc lang="en">A romantic comedy about a down-on-her-luck young woman who falls into a job as a personal assistant to a star quarterback.  He's never had a female assistant before and she knows nothing about football.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051657-1798176474/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=791b2523" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080787-1798284264/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=c72c1017" />
   </programme>
-  <programme start="20261225065712 +0000" stop="20261225082630 +0000" channel="hallmark_romcoms">
-    <title lang="en">Junebug</title>
-    <desc lang="en">Juniper, a book editor turning 40, is magically reconnected with an eight-year-old version of herself who questions her life choices, including the dream of writing her own stories. Stars Autumn Reeser, Aaron O'Connell.</desc>
+  <programme start="20261226125612 +0000" stop="20261226142530 +0000" channel="hallmark_hits">
+    <title lang="en">Unleashing Mr. Darcy</title>
+    <desc lang="en">Elizabeth gets the opportunity of showing her dog in a New York dog show. The judge, Donovan Darcy, comes across as aristocratic and rude, and a chain of misunderstandings unfold, complicating their attraction to one another.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051658-1798181832/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=2051f407" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080788-1798289772/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=dee7a5f6" />
   </programme>
-  <programme start="20261225082630 +0000" stop="20261225095544 +0000" channel="hallmark_romcoms">
-    <title lang="en">Sand Dollar Cove</title>
-    <desc lang="en">Stamford developer Elli works on acquiring beachfront property in Sand Dollar Cove, a quaint Connecticut beach town, but falls for the town's charm and property owner in the process. Chad Michael Murray, Aly Michalka, Clare Bowen.</desc>
+  <programme start="20261226142530 +0000" stop="20261226155719 +0000" channel="hallmark_hits">
+    <title lang="en">Marrying Mr. Darcy</title>
+    <desc lang="en">Elizabeth and Donovan are very different people; she's a down-to-earth high school teacher and he's a reserved New York businessman. So, when they get engaged, their trip to the altar is lively and unpredictable.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10051659-1798187190/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=dea2fbf3" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080789-1798295130/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=7780d2be" />
   </programme>
-  <programme start="20261225095544 +0000" stop="20261225112326 +0000" channel="hallmark_romcoms">
-    <title lang="en">My One &amp; Only</title>
-    <desc lang="en">Contestants on The One, Stephanie and Oliver try to determine if they're fated to be together. Meanwhile, sparks fly between Stephanie and Alex, the handsome ranch owner who acts as their guide. Stars Pascale Hutton and Sam Page.</desc>
+  <programme start="20261226155719 +0000" stop="20261226172925 +0000" channel="hallmark_hits">
+    <title lang="en">A Royal Christmas</title>
+    <desc lang="en">Prince Leopold, heir to the throne of Cordinia, falls in love with Emily Taylor, a humble seamstress from Philadelphia. But the young prince's wishes are challenged by his mother, who wants him to marry royalty.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096750-1798192544/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=375051bd" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080790-1798300639/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=c9d34187" />
   </programme>
-  <programme start="20261225112326 +0000" stop="20261225125244 +0000" channel="hallmark_romcoms">
-    <title lang="en">Wedding Every Weekend</title>
-    <desc lang="en">Nate and Brooke are going to the same four weddings, four weekends in a row. To avoid set-ups, they go together as "wedding buddies." But what starts as a friendship soon becomes deeper. Stars Kimberley Sustad, Paul Campbell.</desc>
+  <programme start="20261226172925 +0000" stop="20261226185843 +0000" channel="hallmark_hits">
+    <title lang="en">Love, Romance &amp; Chocolate</title>
+    <desc lang="en">Emma and chocolatier Luc compete for Belgium's Royal Chocolatier. The beauty and romance of Bruges inspire unique chocolate combinations, but will their entry win without them losing their hearts? Stars Lacey Chabert, Will Kemp.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096751-1798197806/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=149dade5" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080791-1798306165/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=41e44938" />
   </programme>
-  <programme start="20261225125244 +0000" stop="20261225142254 +0000" channel="hallmark_romcoms">
-    <title lang="en">Matching Hearts</title>
-    <desc lang="en">As Valentine's Day nears, a matchmaker is tasked by her mentor to find a match for an entrepreneur who believes staying single is the key to success. Stars Taylor Cole and Ryan Paevey.</desc>
+  <programme start="20261226185843 +0000" stop="20261226202801 +0000" channel="hallmark_hits">
+    <title lang="en">The Dancing Detective: A Deadly Tango</title>
+    <desc lang="en">A no-nonsense detective must reluctantly team up with a charismatic British dance star in order to solve a murder. Stars Lacey Chabert, Will Kemp.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
-      <value>TV-G</value>
+      <value>TV-PG</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096752-1798203164/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=becc76ef" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1543-Non-Stop-Hallmark-Hits-DRM-10080792-1798311523/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=4b0461c8" />
   </programme>
   <programme start="20261225142254 +0000" stop="20261225155212 +0000" channel="hallmark_romcoms">
     <title lang="en">An Unexpected Valentine</title>
@@ -456,181 +280,181 @@
     </rating>
     <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096756-1798224648/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=db231eff" />
   </programme>
-  <programme start="20261224144326 +0000" stop="20261224161231 +0000" channel="hallmark_christmas">
-    <title lang="en">Time for You to Come Home for Christmas</title>
-    <desc lang="en">When Katherine returns home after her husband passed, she meets a veteran who is on his own holiday journey. As Christmas nears, they learn of a bond that may be the miracle they need. Stars Alison Sweeney, Lucas Bryant.</desc>
+  <programme start="20261225202006 +0000" stop="20261225210902 +0000" channel="hallmark_romcoms">
+    <title lang="en">Paris, Revisited</title>
+    <desc lang="en">Nonprofit executive Chelsea is in Paris to secure a major donor, but begins an unexpected journey across Europe to reconnect with her past loves. Stars Lacey Chabert, Scott Michael Foster, Henry Czerny, and Barbara Niven.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
-      <value>TV-G</value>
+      <value>TV-PG</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092678-1798123406/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=5877ed87" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096757-1798230006/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=2901c0ce" />
   </programme>
-  <programme start="20261224161231 +0000" stop="20261224174149 +0000" channel="hallmark_christmas">
-    <title lang="en">The Christmas Eve Feast</title>
-    <desc lang="en">Silvy heads home to Boston for Christmas to prepare the Feast of the Seven Fishes while her Nonna recovers from an injury and is charmed by Ethan, a local photographer documenting the meal. Stars Daniella Monet, Kevin McGarry.</desc>
+  <programme start="20261225210902 +0000" stop="20261225223820 +0000" channel="hallmark_romcoms">
+    <title lang="en">Missing the Boat</title>
+    <desc lang="en">Strangers Kelly and Parker both end up on the same Italian cruise, but after missing the boat during a stop, they're forced to team up and race across southern Italy to catch up. Stars Emilie Ullerup and Kristoffer Polaha.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092679-1798128751/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=0b50576a" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096758-1798232942/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=7e2715f6" />
   </programme>
-  <programme start="20261224174149 +0000" stop="20261224191110 +0000" channel="hallmark_christmas">
-    <title lang="en">A Bramble House Christmas</title>
-    <desc lang="en">Believing his late father was swindled by his nurse, Finn goes undercover to discover the truth. Finn learns that this single mother made a huge impression on his father's life. Stars Autumn Reeser, David Haydn-Jones.</desc>
+  <programme start="20261225223820 +0000" stop="20261226000738 +0000" channel="hallmark_romcoms">
+    <title lang="en">The Greek Aisle</title>
+    <desc lang="en">When Georgia travels to the Greek island of Corfu to finalize an inheritance, she unexpectedly discovers that marrying her handsome co-inheritor is the only way to meet the requirements. Stars Nikki DeLoach, Apostolis Totsikas.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092680-1798134109/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=e3952d69" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096759-1798238300/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=0804f364" />
   </programme>
-  <programme start="20261224191110 +0000" stop="20261224204028 +0000" channel="hallmark_christmas">
-    <title lang="en">Christmas at the Catnip Café</title>
-    <desc lang="en">After inheriting part ownership of a cat cafe, Olivia must spend the weeks leading up to Christmas working there to try and convince veterinarian Ben to sell but manages to find love instead. Staring Erin Cahill and Paul Campbell.</desc>
+  <programme start="20261226000738 +0000" stop="20261226013656 +0000" channel="hallmark_romcoms">
+    <title lang="en">To Barcelona, With Love</title>
+    <desc lang="en">Erica, an American translator, secretly revises a novel set in Barcelona. Everything is fine until bookstore owner Nico invites the credited author, Anna, to the city for a book-signing. Stars Alison Sweeney, Ashley Williams.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092681-1798139470/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=fdcada67" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096760-1798243658/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=9d38cf0a" />
   </programme>
-  <programme start="20261224204028 +0000" stop="20261224221016 +0000" channel="hallmark_christmas">
-    <title lang="en">Christmas in Blue Dog Valley</title>
-    <desc lang="en">Fleeing Hollywood, on-set vet Goldie intends to own the beloved animal clinic in Blue Dog Valley. She strives to earn the town's trust—especially with the help of Cohen, the previous vet's son. Stars Erin Cahill, Andrew Walker.</desc>
+  <programme start="20261226013656 +0000" stop="20261226030614 +0000" channel="hallmark_romcoms">
+    <title lang="en">To Barcelona, Forever</title>
+    <desc lang="en">As Anna travels back to Barcelona, reuniting with Erica to celebrate her engagement to Nico, she meets a charming farmer and accidentally finds herself "engaged" to save his family's legacy. Stars Ashley Williams, Alison Sweeney.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092682-1798144828/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=9c77957c" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096761-1798249016/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=18e59932" />
   </programme>
-  <programme start="20261224221016 +0000" stop="20261224234203 +0000" channel="hallmark_christmas">
-    <title lang="en">A Godwink Christmas</title>
-    <desc lang="en">Through a series of coincidences, known as Godwinks, Paula and Gery find their paths keep crossing at Christmas on Martha's Vineyard, as if they are destined for each other. Stars Kathy Lee Gifford, Kimberly Sustad, Paul Campbell.</desc>
+  <programme start="20261226030614 +0000" stop="20261226043532 +0000" channel="hallmark_romcoms">
+    <title lang="en">Pumpkin Regatta Romance</title>
+    <desc lang="en">When their fathers refuse to move past a disagreement, Nadine, daughter of the boat shop owner, and Ethan, a pumpkin farmer, team up to heal the feud and revive the town's Pumpkin Regatta.  Stars Mishael Morgan, Corey Sevier.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092683-1798150216/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=c5821e67" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096762-1798254374/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=b4ad3a2a" />
   </programme>
-  <programme start="20261224234203 +0000" stop="20261225011121 +0000" channel="hallmark_christmas">
-    <title lang="en">Following Yonder Star</title>
-    <desc lang="en">A former television star waits out a scandal in Vermont. She becomes close with the innkeeper and his daughter while she helps him direct the local children's Christmas pageant. Stars Brooke D'Orsay and John Brotherton.</desc>
+  <programme start="20261226043532 +0000" stop="20261226060450 +0000" channel="hallmark_romcoms">
+    <title lang="en">The Spirit of Halloween</title>
+    <desc lang="en">Everly Stone is very firmly anti-Halloween. That is, until she is visited by three friendly yet spooky spirits who help her rediscover her true self and see what she's been missing all along. Stars Meghan Ory, Kevin McGarry.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092684-1798155723/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=ea69102a" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096763-1798259732/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=71fd42d5" />
   </programme>
-  <programme start="20261225011121 +0000" stop="20261225024043 +0000" channel="hallmark_christmas">
-    <title lang="en">A Maple Valley Christmas</title>
-    <desc lang="en">Rancher Erica has spent her whole life working the family farm with her mother and sister. When Aaron arrives and disrupts her plans, she starts to question what it is she actually wants. Starring Peyton List and Andrew Walker.</desc>
+  <programme start="20261226060450 +0000" stop="20261226073408 +0000" channel="hallmark_romcoms">
+    <title lang="en">Haul Out the Halloween</title>
+    <desc lang="en">New, Halloween-obsessed neighbors inspire residents of Evergreen Lane to haul out their spookiest costumes and décor to become EverSCREAM Lane. Stars Lacey Chabert, Wes Brown, Stephen Tobolowsky, Melissa Peterman, Ellen Travolta.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092685-1798161081/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=4f846b0e" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096764-1798265090/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=bd511098" />
   </programme>
-  <programme start="20261225024043 +0000" stop="20261225041001 +0000" channel="hallmark_christmas">
-    <title lang="en">The Snowflake Effect</title>
-    <desc lang="en">A White Elephant gift gone wrong brings Tanya bad luck, and she and Jason have until Christmas to track it down and reverse the curse...and maybe fall in love along the way. Stars Heather Hemmens, Mark Ghanime.</desc>
+  <programme start="20261226073408 +0000" stop="20261226090311 +0000" channel="hallmark_romcoms">
+    <title lang="en">Wedding Season</title>
+    <desc lang="en">Journalist Trish is on back-to-back bridesmaid duty for her three best friends. Finding herself without a date, she pairs up with photographer Ryan, the brother of her best friend. Stars Stephanie Bennett &amp; Casey Deidrick.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092686-1798166443/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=b7fa13cd" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096765-1798270448/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=2dd60829" />
   </programme>
-  <programme start="20261225041001 +0000" stop="20261225054306 +0000" channel="hallmark_christmas">
-    <title lang="en">The Most Wonderful Time of the Year</title>
-    <desc lang="en">Single mom Jennifer Cullen is having trouble finding joy in the holiday season.  Then her Uncle Ralph arrives at her home with the young, handsome Morgan Derby.  Morgan's love of Christmas, and life, is contagious.</desc>
+  <programme start="20261226090311 +0000" stop="20261226103229 +0000" channel="hallmark_romcoms">
+    <title lang="en">Raise a Glass to Love</title>
+    <desc lang="en">Aspiring Master Sommelier Jenna returns to her family vineyard to study and is intrigued by the natural methods of the handsome new, Argentinian winemaker, Marcelo. Stars Laura Osnes, Juan Pablo Di Pace.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092687-1798171801/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=b09ef724" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096766-1798275791/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=b8ca3efa" />
   </programme>
-  <programme start="20261225054306 +0000" stop="20261225071224 +0000" channel="hallmark_christmas">
-    <title lang="en">Santa Tell Me</title>
-    <desc lang="en">A design show host finds a letter from Santa promising to meet her true love, a man named Nick, by Christmas Eve. Meeting three Nicks complicates her search. Stars Erin Krakow, Daniel Lissing, Benjamin Ayres, Christopher Russell.</desc>
+  <programme start="20261226103229 +0000" stop="20261226120235 +0000" channel="hallmark_romcoms">
+    <title lang="en">You Had Me at Aloha</title>
+    <desc lang="en">Knowing they need each other to further their careers, two co-hosts of a travel show set in Hawaii clash over their production ideas, but soon realize they balance each other, on and off the screen. Pascale Hutton, Kavan Smith.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092688-1798177386/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=b8f03c3c" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096767-1798281149/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=dff22888" />
   </programme>
-  <programme start="20261225071224 +0000" stop="20261225084148 +0000" channel="hallmark_christmas">
-    <title lang="en">Single on the 25th</title>
-    <desc lang="en">Despite being lonely during the holidays, Nell finds a fresh outlook when her neighbor Cooper shows her the joy of celebrating Christmas single. Starring Lyndsy Fonseca and Daniel Lissing.</desc>
+  <programme start="20261226120235 +0000" stop="20261226133153 +0000" channel="hallmark_romcoms">
+    <title lang="en">Aussie at Heart</title>
+    <desc lang="en">Samara, a former lawyer now event planner, reunites with Nate, her ex‑coworker and rival, to plan a couple's anniversary in Queensland and begin to confront their past and fall for each other. Stars Rhiannon Fish, Daniel Lissing.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092689-1798182744/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=fbd37284" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096768-1798286555/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=494fed1a" />
   </programme>
-  <programme start="20261225084148 +0000" stop="20261225101215 +0000" channel="hallmark_christmas">
-    <title lang="en">The Sweetest Christmas</title>
-    <desc lang="en">A struggling pastry chef must embrace the Christmas spirit or risk losing both the contest and a second chance at love. Stars Lacey Chabert and Lea Coco.</desc>
+  <programme start="20261226133153 +0000" stop="20261226150111 +0000" channel="hallmark_romcoms">
+    <title lang="en">The Wedding Cottage</title>
+    <desc lang="en">A wedding guide creator must convince an uninspired artist and owner of a special wedding cottage to renovate the run down cottage to host a contest winning couple for their dream wedding. Starring Erin Krakow and Brendan Penny.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092690-1798188108/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=edff0db1" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096769-1798291913/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=2a9ac7c7" />
   </programme>
-  <programme start="20261225101215 +0000" stop="20261225114025 +0000" channel="hallmark_christmas">
-    <title lang="en">Pride, Prejudice, and Mistletoe</title>
-    <desc lang="en">When Darcy returns home to plan a Christmas charity event with her old rival Luke, she realizes what is important in life by repairing her relationship with her father and finding love.  Stars Lacey Chabert and Brendan Penny.</desc>
+  <programme start="20261226150111 +0000" stop="20261226163029 +0000" channel="hallmark_romcoms">
+    <title lang="en">Villa Amore</title>
+    <desc lang="en">Liara goes to Italy and impulsively buys the villa where her parents met. She soon learns she is in way over her head and must ask a lawyer-turned-handyman to help her renovate. Stars Eloise Mumford, Kevin McGarry.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092691-1798193535/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=71ecbf4d" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096770-1798297271/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=2074f009" />
   </programme>
-  <programme start="20261225114025 +0000" stop="20261225130943 +0000" channel="hallmark_christmas">
-    <title lang="en">The Most Wonderful Secret</title>
-    <desc lang="en">An art teacher visiting family for Christmas starts receiving gifts from "Your Secret Norma." With the late Norma's son, she follows a scavenger hunt and finds love and purpose along the way. Stars Tammin Sursok, Peter Porte.</desc>
+  <programme start="20261226163029 +0000" stop="20261226175906 +0000" channel="hallmark_romcoms">
+    <title lang="en">Winter Castle</title>
+    <desc lang="en">When Jenny attends a wedding at a magical ice hotel, she is surprised when she connects with the best man, Craig, and his daughter. Will the romance of the hotel bring them together? Stars Emilie Ullerup and Kevin McGarry.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092692-1798198825/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=dccbb244" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096771-1798302629/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=63b092b8" />
   </programme>
-  <programme start="20261225130943 +0000" stop="20261225144042 +0000" channel="hallmark_christmas">
-    <title lang="en">A Godwink Christmas: Meant for Love</title>
-    <desc lang="en">A series of unlikely coincidences and a little Christmas magic bring two strangers together while on a road trip, at a wedding, and in the pursuit of their dreams. Stars Cindy Busby, Ben Hollingsworth, Kathie Lee Gifford.</desc>
+  <programme start="20261226175906 +0000" stop="20261226192757 +0000" channel="hallmark_romcoms">
+    <title lang="en">Snowkissed</title>
+    <desc lang="en">A travel-averse journalist chases her dream assignment where she unwillingly finds herself mentoring a handsome B&amp;B owner who wants to be a tour guide. Stars Jen Lilley, Chris McNally.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092693-1798204183/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=b1f336ed" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1268-Non-Stop-RomComs-DRM-10096772-1798307946/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=392df592" />
   </programme>
   <programme start="20261225144042 +0000" stop="20261225161236 +0000" channel="hallmark_christmas">
     <title lang="en">Crown for Christmas</title>
@@ -676,181 +500,181 @@
     </rating>
     <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092697-1798225872/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=825af260" />
   </programme>
-  <programme start="20261224143732 +0000" stop="20261224160650 +0000" channel="hallmark_mysteries">
-    <title lang="en">A Zest for Death: A Hannah Swensen Mystery</title>
-    <desc lang="en">Hannah solves a murder while her relationship with Mike is on the rocks. Alison Sweeney, Cameron Mathison, Barbara Niven.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-PG</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062526-1798123052/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=7aa3e4c9" />
-  </programme>
-  <programme start="20261224160650 +0000" stop="20261224173808 +0000" channel="hallmark_mysteries">
-    <title lang="en">Morning Show Mysteries: Countdown to Murder</title>
-    <desc lang="en">When the owners of a popular grocery store chain are killed, Billie finds macabre clues linking the deaths to a children's countdown song, Five Little Ducks. Stars Holly Robinson Peete and Rick Fox.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-PG</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062527-1798128410/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=c50d34a5" />
-  </programme>
-  <programme start="20261224173808 +0000" stop="20261224190726 +0000" channel="hallmark_mysteries">
-    <title lang="en">Morning Show Mysteries: Death by Design</title>
-    <desc lang="en">Chef Billie Blessings' best friend Marian is hired to redecorate the TV studio. When Marian's twin sister is murdered, Billie must investigate their close friends to find the killer. Stars Holly Robinson Peete, Rick Fox.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-PG</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062528-1798133888/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=fd6e4f77" />
-  </programme>
-  <programme start="20261224190726 +0000" stop="20261224203644 +0000" channel="hallmark_mysteries">
-    <title lang="en">Morning Show Mysteries: Murder Ever After</title>
-    <desc lang="en">TV host Billie Blessings finds bones in the basement of an old friend's house, unearthing a dark secret that threatens to unravel the lives of the most powerful people in her city.  Stars Holly Robinson Peete, Colin Lawrence.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-PG</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062529-1798139246/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=3bf50808" />
-  </programme>
-  <programme start="20261224203644 +0000" stop="20261224220602 +0000" channel="hallmark_mysteries">
-    <title lang="en">Crimes of Fashion: Killer Clutch</title>
-    <desc lang="en">An American psychologist, hired to coach a fashion designer, helps a guarded French detective unravel a list of fashionable suspects after a murder happens backstage of a Paris fashion show. Stars Brooke D'Orsay, Gilles Marini.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-PG</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062530-1798144604/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=8a500d00" />
-  </programme>
-  <programme start="20261224220602 +0000" stop="20261224233520 +0000" channel="hallmark_mysteries">
-    <title lang="en">The Jane Mysteries: Inheritance Lost</title>
-    <desc lang="en">Singer Jane DaSilva inherits the family foundation which finds justice for those who aren't able to help themselves. Together with Detective John Cameron she brings hope to many hopeless cases. Stars Jodie Sweetin, Stephen Huszar.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-PG</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062531-1798149962/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=17c88d09" />
-  </programme>
-  <programme start="20261224233520 +0000" stop="20261225010438 +0000" channel="hallmark_mysteries">
-    <title lang="en">Family Practice Mysteries: Coming Home</title>
-    <desc lang="en">A former Army surgeon moves back to her hometown and joins a practice of family doctors, but when she's drawn into solving the mysterious death of a patient, her quiet life becomes upended. Stars Amanda Schull, Brendan Penny.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-PG</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062532-1798155320/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=7d0e5266" />
-  </programme>
-  <programme start="20261225010438 +0000" stop="20261225023300 +0000" channel="hallmark_mysteries">
-    <title lang="en">Gourmet Detective Pilot</title>
-    <desc lang="en">A chef turned culinary sleuth is partnered with a beautiful detective to unravel the clues surrounding the unexpected death of a guest at a prestigious dinner party. Stars Dylan Neal, Brooke Burns and Matthew Kevin Anderson.</desc>
+  <programme start="20261225204030 +0000" stop="20261225220948 +0000" channel="hallmark_christmas">
+    <title lang="en">Tidings for the Season</title>
+    <desc lang="en">News anchor, Adam, is challenged by superfan, Robbie, to report good news at Christmas. Adam reluctantly takes him under his wing and finds a connection with Robbie's mom. Stars Tamera Mowry-Housley, BJ Britt, Elijah-Justus Lewis.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062533-1798160678/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=67b0a48e" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092698-1798231230/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=6df4860f" />
   </programme>
-  <programme start="20261225023300 +0000" stop="20261225040233 +0000" channel="hallmark_mysteries">
-    <title lang="en">A Healthy Place to Die: A Gourmet Detective Mystery</title>
-    <desc lang="en">When Henry, the Gourmet Detective, is invited as a guest speaker at a luxury resort spa, he quickly finds himself at the center of another murder. Stars Dylan Neal and Brooke Burns.</desc>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Hallmark</category>
-    <rating system="VCHIP">
-      <value>TV-PG</value>
-    </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062534-1798165980/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=512a388d" />
-  </programme>
-  <programme start="20261225040233 +0000" stop="20261225053421 +0000" channel="hallmark_mysteries">
-    <title lang="en">Death al Dente: A Gourmet Detective Mystery</title>
-    <desc lang="en">San Francisco homicide detective Maggie Price and former, world-class chef Henry Ross are on the case once again. The crime-solving odd couple investigates the murder of Henry's friend.</desc>
+  <programme start="20261225220948 +0000" stop="20261225233910 +0000" channel="hallmark_christmas">
+    <title lang="en">Checkin' It Twice</title>
+    <desc lang="en">A journeyman hockey player falls for a real estate agent in a career crisis when he's traded to her hometown and moves into the cottage in her hockey loving family's backyard. Starring Kim Matula and Kevin McGarry.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062535-1798171353/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=7a5573f6" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092699-1798236588/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=4eb06dbf" />
   </programme>
-  <programme start="20261225053421 +0000" stop="20261225070339 +0000" channel="hallmark_mysteries">
-    <title lang="en">Eat, Drink and Be Buried: A Gourmet Detective Mystery</title>
-    <desc lang="en">Henry and Maggie attend party of a local publisher, where his son and stepson reenact a historical dual. Someone, however, has loaded the pistol with a real musket ball, so when son pulls the trigger, he kills his stepbrother.</desc>
+  <programme start="20261225233910 +0000" stop="20261226010828 +0000" channel="hallmark_christmas">
+    <title lang="en">A Reason for the Season</title>
+    <desc lang="en">In order to earn her trust fund and with the help of a handsome local attorney, Evie is tasked with granting Christmas wishes to the people who saved her life on the night of her birth.  Stars Taylor Cole and Kevin McGarry.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062536-1798176861/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=7e246f41" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092700-1798241950/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=3f6c1d6b" />
   </programme>
-  <programme start="20261225070339 +0000" stop="20261225083422 +0000" channel="hallmark_mysteries">
-    <title lang="en">Roux the Day: A Gourmet Detective Mystery</title>
-    <desc lang="en">Henry and Maggie find themselves in a murder mystery where secrets hidden within a treasured recipe book have dire consequences for all who own it. Starring Dylan Neal and Brooke Burns.</desc>
+  <programme start="20261226010828 +0000" stop="20261226023746 +0000" channel="hallmark_christmas">
+    <title lang="en">Adopting St. Nick</title>
+    <desc lang="en">After "adopting a grandparent" from a new retirement community for the holidays, Maren and her daughter Leah cross paths with program's manager, Reid, and its suspiciously jolliest of residents. Stars Amy Groening, Michael Rady.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
-      <value>TV-PG</value>
+      <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062537-1798182219/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=7c5d27dc" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092701-1798247308/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=ef14d34b" />
   </programme>
-  <programme start="20261225083422 +0000" stop="20261225100340 +0000" channel="hallmark_mysteries">
-    <title lang="en">One Bad Apple: A Hannah Swensen Mystery</title>
-    <desc lang="en">Hannah meets a new side of law &amp; order as she investigates a murder and crosses paths with by-the-books prosecuting attorney Chad Norton.  Meanwhile, Delores has a secret. Stars Alison Sweeney, Victor Webster and Barbara Niven.</desc>
+  <programme start="20261226023746 +0000" stop="20261226040804 +0000" channel="hallmark_christmas">
+    <title lang="en">Christmas Getaway</title>
+    <desc lang="en">Hoping to spend the holiday relaxing, a travel writer takes a traditional Christmas vacation for the first time.  Through a rental mix up, she finds herself double booked for the holiday.  Stars Bridget Regan, Travis Van Winkle.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
-      <value>TV-PG</value>
+      <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062538-1798187662/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=22833af8" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092702-1798252666/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=bda153d4" />
   </programme>
-  <programme start="20261225100340 +0000" stop="20261225113258 +0000" channel="hallmark_mysteries">
-    <title lang="en">A Sprinkle of Deceit: A Hannah Swensen Mystery</title>
-    <desc lang="en">Hannah and Chad flirt with their own paths to solve the same murder while working to clear a colleague who is implicated in the crime. Meanwhile, Delores gets her big break. Stars Alison Sweeney, Victor Webster and Barbara Niven.</desc>
+  <programme start="20261226040804 +0000" stop="20261226054812 +0000" channel="hallmark_christmas">
+    <title lang="en">Holiday Ever After: A Disney World Wish Come True (Extended Cut)</title>
+    <desc lang="en">After a disastrous blind date, a spontaneous reporter and a meticulous executive find themselves stuck together on a Christmas trip to Walt Disney World, where a holiday wish and Disney magic turn their rivalry into romance.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
-      <value>TV-PG</value>
+      <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062539-1798193020/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=4d3f55ff" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092703-1798258084/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=5a452fe2" />
   </programme>
-  <programme start="20261225113258 +0000" stop="20261225130216 +0000" channel="hallmark_mysteries">
-    <title lang="en">Reality Bites: A Hannah Swensen Mystery</title>
-    <desc lang="en">Hannah's favorite reality show takes over The Cookie Jar. When the producer is found dead, Hannah and Norman team up to track down the killer. Chad invites Hannah to court. Stars Alison Sweeney, Victor Webster, and Barbara Niven.</desc>
+  <programme start="20261226054812 +0000" stop="20261226072335 +0000" channel="hallmark_christmas">
+    <title lang="en">Holiday Touchdown: A Chiefs Love Story (Extended Cut)</title>
+    <desc lang="en">Chiefs superfan Alana tries to win the Fan of the Year Award as a Christmas gift for her family, falling in love with someone in the Chiefs front office along the way. Stars Hunter King, Tyler Hynes.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
-      <value>TV-PG</value>
+      <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062540-1798198378/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=3b566df7" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092704-1798264092/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=94bd1680" />
   </programme>
-  <programme start="20261225130216 +0000" stop="20261225143134 +0000" channel="hallmark_mysteries">
-    <title lang="en">Pie to Die For: A Hannah Swensen Mystery</title>
-    <desc lang="en">When Hannah's customer and Delores' theater rival is murdered, Hannah must find her killer in order to save her mother's reputation. Chad and Hannah's romance blossoms. Stars Alison Sweeney, Victor Webster, and Barbara Niven.</desc>
+  <programme start="20261226072335 +0000" stop="20261226085528 +0000" channel="hallmark_christmas">
+    <title lang="en">On the 12th Date of Christmas</title>
+    <desc lang="en">Two co-workers vying for the same promotion are tasked to create a 12 Days of Christmas scavenger hunt to promote the premiere of a new hotel. Stars Mallory Jansen and Tyler Hynes.</desc>
     <category lang="en">Movie</category>
     <category lang="en">Drama</category>
     <category lang="en">Hallmark</category>
     <rating system="VCHIP">
-      <value>TV-PG</value>
+      <value>TV-G</value>
     </rating>
-    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062541-1798203736/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=23a70f1f" />
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092705-1798269815/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=a7f9e731" />
+  </programme>
+  <programme start="20261226085528 +0000" stop="20261226102520 +0000" channel="hallmark_christmas">
+    <title lang="en">Return to Santa</title>
+    <desc lang="en">When Santa finds Jake's decades old Christmas list, he decides to fast track all the wishes, disrupting Jake's practical life and jeopardizing his reconnection with childhood best friend Julie. Stars Paul Campbell, Rachel Boston.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092706-1798275328/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=61375f5a" />
+  </programme>
+  <programme start="20261226102520 +0000" stop="20261226115438 +0000" channel="hallmark_christmas">
+    <title lang="en">The Christmas Cottage</title>
+    <desc lang="en">Interior designer Lacey and the maid-of-honor in her best friends wedding finds herself snowed in at the Christmas Cottage, alongside her ex-boyfriend. Stars Merritt Patterson and Steve Lund.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092707-1798280720/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=f4551059" />
+  </programme>
+  <programme start="20261226115438 +0000" stop="20261226132356 +0000" channel="hallmark_christmas">
+    <title lang="en">Who's Coming for Christmas?</title>
+    <desc lang="en">Inspired by her late grandmother, Julie plans Christmas Eve dinner in her new home, without a guest list, and has faith that the eight seats around her table will be filled by friends and neighbors. Stars Rhiannon Fish, Jake Foy.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092708-1798286078/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=22a7f399" />
+  </programme>
+  <programme start="20261226132356 +0000" stop="20261226145207 +0000" channel="hallmark_christmas">
+    <title lang="en">Christmas Made to Order</title>
+    <desc lang="en">Steven recruits holiday coordinator Gretchen to bring Christmas joy to his family. Neither expected the Christmas spirit to bring them closer to each other.  Stars Alexa PenaVega and Jonathan Bennett.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092709-1798291436/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=4a38b587" />
+  </programme>
+  <programme start="20261226145207 +0000" stop="20261226162125 +0000" channel="hallmark_christmas">
+    <title lang="en">Winter Wonderlanes</title>
+    <desc lang="en">Audrey helps her grandmother sell their family's bowling alley by reviving the holiday tournament which brings memories, life decisions, and romantic feelings for her ex-boyfriend Jason. Stars Ashley Newbrough, Franco Lo Presti.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092710-1798296727/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=27a9d266" />
+  </programme>
+  <programme start="20261226162125 +0000" stop="20261226175043 +0000" channel="hallmark_christmas">
+    <title lang="en">Christmas Under the Lights</title>
+    <desc lang="en">Emily reluctantly returns home to her family's rescue ranch to organize the Christmas Carnival and works with a handsome artist to honor her mother. Starring Heather Hemmens, Marco Grazzini.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092711-1798302085/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=15f13788" />
+  </programme>
+  <programme start="20261226175043 +0000" stop="20261226192001 +0000" channel="hallmark_christmas">
+    <title lang="en">'Tis the Season for Setups</title>
+    <desc lang="en">When organized caterer Lexi and chill snowboarder Ridge  notice a spark between their single parents, they begrudgingly team up to set them up. Stars Amanda Schull, Victor Webster, Barbara Niven.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092712-1798307443/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=a6e666e8" />
+  </programme>
+  <programme start="20261226192001 +0000" stop="20261226204918 +0000" channel="hallmark_christmas">
+    <title lang="en">Mystery on Mistletoe Lane</title>
+    <desc lang="en">New to town, Heidi Wicks and her kids discover a Christmas mystery in their historic home. Local handyman and historian David helps along the way, finding his own surprising connection. Starring Victor Webster and Erica Cerra.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1187-Non-Stop-Christmas-DRM-10092713-1798312801/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=e84fdaa8" />
   </programme>
   <programme start="20261225143134 +0000" stop="20261225160052 +0000" channel="hallmark_mysteries">
     <title lang="en">Sugar &amp; Vice: A Hannah Swensen Mystery</title>
@@ -895,5 +719,181 @@
       <value>TV-G</value>
     </rating>
     <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062545-1798225168/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=069055cd" />
+  </programme>
+  <programme start="20261225202951 +0000" stop="20261225220318 +0000" channel="hallmark_mysteries">
+    <title lang="en">Hailey Dean Mysteries: A Marriage Made for Murder</title>
+    <desc lang="en">Hailey finds herself entangled in Atlanta's notorious "Black Widow" murder case and it will take all her personal resources to bring the killer to justice.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062546-1798230591/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=8c69c133" />
+  </programme>
+  <programme start="20261225220318 +0000" stop="20261225233236 +0000" channel="hallmark_mysteries">
+    <title lang="en">Hailey Dean Mysteries: A Will to Kill</title>
+    <desc lang="en">Emotionally ready to confront her fiancé's 15-year-old murder, Hailey finds herself caught up in the case of a missing college coed.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062547-1798236198/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=b207242d" />
+  </programme>
+  <programme start="20261225233236 +0000" stop="20261226010153 +0000" channel="hallmark_mysteries">
+    <title lang="en">Emma Fielding Mysteries: Site Unseen</title>
+    <desc lang="en">A dedicated archaeologist gets involved in a murder investigation when she and her students unearth a dead body while searching for evidence of a 17th-century coastal Maine settlement. Stars Courtney Thorne-Smith and James Tupper.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-PG</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062548-1798241556/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=86d184fc" />
+  </programme>
+  <programme start="20261226010153 +0000" stop="20261226023111 +0000" channel="hallmark_mysteries">
+    <title lang="en">Emma Fielding Mysteries: Past Malice</title>
+    <desc lang="en">When Emma Fielding is recruited to aid in a groundbreaking discovery beneath the Chandler Castle, she is swept into another mystery when she finds her colleague murdered in the crypts. Stars Courtney Thorne Smith, James Tupper.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062549-1798246913/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=02bc3869" />
+  </programme>
+  <programme start="20261226023111 +0000" stop="20261226035829 +0000" channel="hallmark_mysteries">
+    <title lang="en">Emma Fielding Mysteries: More Bitter than Death</title>
+    <desc lang="en">After a friend and head of the National Archaeological Society meets an untimely death, Emma and Agent Conner find themselves questioning her colleagues' motives. Stars Courtney Thorne-Smith, James Tupper.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062550-1798252271/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=556064f6" />
+  </programme>
+  <programme start="20261226035829 +0000" stop="20261226052807 +0000" channel="hallmark_mysteries">
+    <title lang="en">Ruby Herring Mysteries: Silent Witness</title>
+    <desc lang="en">When consumer reporter, Ruby Herring stumbles onto a murder, the spunky redhead discovers a knack for crime solving. With the help of a handsome detective, Ruby finds a new career covering crime. Stars Taylor Cole, Stephen Huszar.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-PG</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062551-1798257509/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=2785e5b8" />
+  </programme>
+  <programme start="20261226052807 +0000" stop="20261226065820 +0000" channel="hallmark_mysteries">
+    <title lang="en">Ruby Herring Mysteries: Her Last Breath</title>
+    <desc lang="en">Ruby and Detective Killian investigate a suspicious fatal car accident. With their yin and yang relationship, they solve the case, until Ruby finds new evidence that they may have it all wrong. Stars Taylor Cole, Stephen Huszar.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-PG</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062552-1798262887/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=db0c0b7b" />
+  </programme>
+  <programme start="20261226065820 +0000" stop="20261226082738 +0000" channel="hallmark_mysteries">
+    <title lang="en">Ruby Herring Mysteries: Prediction Murder</title>
+    <desc lang="en">When crime reporter Ruby Herring receives clues to a murder that happened five years earlier involving a local psychic, she joins forces with Detective Jake Killian to help crack the case. Stars Taylor Cole, Stephen Huszar.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-PG</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062553-1798268300/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=df9eb15c" />
+  </programme>
+  <programme start="20261226082738 +0000" stop="20261226095656 +0000" channel="hallmark_mysteries">
+    <title lang="en">Witness to Murder: A Darrow Mystery</title>
+    <desc lang="en">Attorney Claire Darrow defends an old colleague of her mother's for murder. Things get complex when Claire's romantic interest, Miles, is named as prosecuting attorney on the case. Starring Kimberly Williams-Paisley, Tom Cavanagh.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-PG</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062554-1798273658/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=7ab2b39c" />
+  </programme>
+  <programme start="20261226095656 +0000" stop="20261226112755 +0000" channel="hallmark_mysteries">
+    <title lang="en">Chronicle Mysteries: Recovered</title>
+    <desc lang="en">Alex McPherson launches a podcast with a cold case from her past. With the help of local reporter, Drew Godfrey, new mysteries mix with old as the two work to recover what's been lost. Starring Alison Sweeney and Benjamin Ayres.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-PG</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062555-1798279016/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=f7a9af4f" />
+  </programme>
+  <programme start="20261226112755 +0000" stop="20261226125948 +0000" channel="hallmark_mysteries">
+    <title lang="en">Chronicle Mysteries: The Wrong Man</title>
+    <desc lang="en">Podcaster Alex McPherson seeks the truth behind the tragic death of a young lawyer, while partner Drew finds himself diving into the shady mishaps of a shipping company. Starring Alison Sweeney and Benjamin Ayres.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-PG</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062556-1798284475/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=8211b699" />
+  </programme>
+  <programme start="20261226125948 +0000" stop="20261226143037 +0000" channel="hallmark_mysteries">
+    <title lang="en">Chronicle Mysteries: Vines That Bind</title>
+    <desc lang="en">Podcaster Alex McPherson travels to a vineyard to investigate the suspicious death of a winemaker, while partner Drew explores corporate buyouts surrounding the vineyard's town. Starring Alison Sweeney and Benjamin Ayres.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-PG</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062557-1798289988/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=18f4eb5b" />
+  </programme>
+  <programme start="20261226143037 +0000" stop="20261226155955 +0000" channel="hallmark_mysteries">
+    <title lang="en">Haunted Harmony Mysteries: Key to the Castle</title>
+    <desc lang="en">When a ghost hunter show comes to town, it's up to Gethsemane and Eamon to solve the unexpected murder of the host, allowing the new spirit to cross-over. Stars Tamera Mowry-Housley, Risteard Cooper, Marco Grazzini. Movie #3.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-PG</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062558-1798295437/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=539db20c" />
+  </programme>
+  <programme start="20261226155955 +0000" stop="20261226172913 +0000" channel="hallmark_mysteries">
+    <title lang="en">Haunted Harmony Mysteries: Prelude to a Wedding</title>
+    <desc lang="en">When Gethsemane is invited to play at a wedding, she and Eamon find themselves involved in the death of a member of the bridal party. Stars Tamera Mowry-Housley, Risteard Cooper, Marco Grazzini. Movie #4.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-PG</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062559-1798300795/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=65f0cbe0" />
+  </programme>
+  <programme start="20261226172913 +0000" stop="20261226185831 +0000" channel="hallmark_mysteries">
+    <title lang="en">Picture Perfect Mysteries: Newlywed and Dead</title>
+    <desc lang="en">Photographer Allie Adams is shocked when the groom at a wedding she is covering is shot dead. What's even worse, is she must convince Detective Sam Acosta that her brother isn't the killer. Stars Alexa PenaVega, Carlos PenaVega.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-PG</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062560-1798306153/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=bbac5279" />
+  </programme>
+  <programme start="20261226185831 +0000" stop="20261226202559 +0000" channel="hallmark_mysteries">
+    <title lang="en">Picture Perfect Mysteries: Dead Over Diamonds</title>
+    <desc lang="en">Photographer Allie and Detective Sam's investigation into a priceless stolen necklace leads to danger and an unexpected death. Stars Alexa &amp; Carlos PenaVega, Erik Estrada.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Hallmark</category>
+    <rating system="VCHIP">
+      <value>TV-PG</value>
+    </rating>
+    <icon src="https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/program-Linear-1186-Non-Stop-Mysteries-DRM-10062561-1798311511/poster/landscape/frequency-thumbnail?locale=en&amp;one_etagHash=4a16634c" />
   </programme>
 </tv>
